@@ -5,7 +5,6 @@
 **Adversarial Self-Play with Formal Safety Verification for Provable LLM Jailbreak Defense**
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Course](https://img.shields.io/badge/CMU-14--795%20AIIS-red.svg)](#)
 
 </div>
