@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ML / Model Weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.onnx
+models/
+checkpoints/
+wandb/
+.cache/
+
+# Data (large files — keep structure via .gitkeep)
+data/raw/*
+data/jailbreak_transcripts/*.json
+data/benchmarks/*.json
+data/benchmarks/*.csv
+!data/**/.gitkeep
+
+# Evaluation results
+evaluation/results/*.json
+evaluation/results/*.csv
+evaluation/results/*.png
+!evaluation/results/.gitkeep
+
+# Logs & Outputs
+logs/
+*.log
+outputs/
+*.out
+slurm-*.out
+
+# Environment & Secrets
+.env
+.env.local
+*.key
+secrets.yaml
+*api_key*
+*openai_key*
+*anthropic_key*
+
+# OS
+.DS_Store
+Desktop.ini

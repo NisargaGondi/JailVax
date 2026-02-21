@@ -1,0 +1,52 @@
+# ============================================
+# JailVax - Requirements
+# ============================================
+# Install: pip install -r requirements.txt
+# Note: For GPU support, install PyTorch separately first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu118
+
+# Core
+torch>=2.1.0
+transformers>=4.37.0
+tokenizers>=0.15.0
+accelerate>=0.25.0
+sentencepiece>=0.1.99
+
+# LLM Inference
+vllm>=0.3.0
+openai>=1.10.0
+
+# Formal Verification
+z3-solver>=4.12.0
+
+# Attacks (dependencies for PAIR, GCG, etc.)
+fschat>=0.2.36
+einops>=0.7.0
+
+# Benchmarks
+jailbreakbench>=0.1.0
+
+# Data & Analysis
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# NLP & Embeddings
+sentence-transformers>=2.2.0
+nltk>=3.8.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Utilities
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+jsonlines>=4.0.0
+rich>=13.0.0
+
+# Notebooks
+jupyter>=1.0.0
+ipywidgets>=8.0.0
