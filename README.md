@@ -103,7 +103,7 @@ JailVax/
 
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/JailVax.git
+git clone https://github.com/NisargaGondi/JailVax.git
 cd JailVax
 
 # Run the setup script (creates venv, installs deps)
@@ -161,9 +161,8 @@ python crescendo_attack.py \
 
 ```bash
 cd defense/formal_verification
-python verify.py \
-    --transcript ../../data/jailbreak_transcripts/crescendo_results.json \
-    --rules ../../formal_rules/rules/base_rules.py
+python run_jailvax.py          # Z3 prototype demo (educational pipeline)
+python jailvax_verify.py       # Full 11-rule verifier (import as library)
 ```
 
 ### Evaluating Results

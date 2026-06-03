@@ -38,9 +38,8 @@ checkpoints/
 wandb/
 .cache/
 
-# Data (large files — keep structure via .gitkeep)
+# Data (large raw corpora only — combined/verified transcripts are tracked)
 data/raw/*
-data/jailbreak_transcripts/*.json
 data/benchmarks/*.json
 data/benchmarks/*.csv
 !data/**/.gitkeep
